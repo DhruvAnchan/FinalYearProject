@@ -1,0 +1,21 @@
+# Requirements for 3D DBT Model Formation and NIfTI Conversion
+#
+# To install all dependencies:
+# pip install -r requirements.txt
+
+# Core Libraries for Array Manipulation and Scientific Computing
+numpy
+scipy
+
+# DICOM Reading and Decompression (Critical for handling compressed files)
+pydicom
+pylibjpeg
+pylibjpeg-libjpeg
+
+# Visualization and NIfTI Handling
+vtk
+nibabel
+
+# Note: The 'vtk' library can sometimes be large to install. 
+# Depending on the system, users might also use 'pip install vtk' 
+# or use conda for smoother installation.
